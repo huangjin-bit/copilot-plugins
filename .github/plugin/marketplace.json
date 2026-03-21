@@ -1,0 +1,19 @@
+{
+  "name": "lttatt-ground-agent-plugins",
+  "metadata": {
+    "description": "LttAtt plugins",
+    "version": "1.0.0"
+  },
+  "owner": {
+    "name": "易从",
+    "email": "781574155@qq.com"
+  },
+  "plugins": [
+    {
+      "name": "requirements-analyst",
+      "source": "./plugins/requirements-analyst",
+      "description": "Requirements Analyst plugin.",
+      "version": "1.0.0"
+    }
+  ]
+}
