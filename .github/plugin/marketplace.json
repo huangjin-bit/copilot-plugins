@@ -10,9 +10,9 @@
   },
   "plugins": [
     {
-      "name": "requirements-analyst",
-      "source": "./plugins/requirements-analyst",
-      "description": "Requirements Analyst plugin.",
+      "name": "lttatt-ground",
+      "source": "./plugins/lttatt-ground",
+      "description": "LttAtt Ground plugin.",
       "version": "1.0.0"
     }
   ]
