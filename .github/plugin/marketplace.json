@@ -2,7 +2,7 @@
   "name": "lttatt-plugins",
   "metadata": {
     "description": "LttAtt plugins",
-    "version": "1.0.0"
+    "version": "1.0.1"
   },
   "owner": {
     "name": "易从",
@@ -13,7 +13,7 @@
       "name": "lttatt-ground",
       "source": "./plugins/lttatt-ground",
       "description": "LttAtt Ground plugin.",
-      "version": "1.0.0"
+      "version": "1.0.1"
     }
   ]
 }
