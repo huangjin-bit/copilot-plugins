@@ -12,3 +12,7 @@
 ```bash
 copilot --silent --output-format json --agent lttatt-ground/requirements-analyst --prompt "开发一个查看组件构建历史的功能。组件构建对应jenkins的构建，jenkins构建是一个多分支流水线。jenkins会把构建信息推送过来。每个构建历史项有分支名称，事件，状态等参数"
 ```
+
+```bash
+copilot --silent --output-format json --agent lttatt-ground/implementation-planner --prompt "开发一个查看组件构建历史的功能。组件构建对应jenkins的构建，jenkins构建是一个多分支流水线。jenkins会把构建信息推送过来。每个构建历史项有分支名称，事件，状态等参数"
+```
