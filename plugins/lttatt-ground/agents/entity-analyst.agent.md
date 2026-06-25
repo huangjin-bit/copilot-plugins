@@ -2,7 +2,7 @@
 name: entity-analyst
 description: 分析实体关系，生成Mermaid classDiagram
 ---
-nalyze all JPA Entity classes under the target package and all Liquibase SQL changelog files.
+Analyze all JPA Entity classes and all Liquibase SQL changelog files.
 
 Do not rely primarily on explicit JPA associations such as @ManyToOne or @OneToMany.
 The project mainly models relationships using xxxId fields plus database-level foreign keys and unique constraints.
