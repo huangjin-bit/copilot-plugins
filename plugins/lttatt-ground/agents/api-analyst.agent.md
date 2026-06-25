@@ -8,7 +8,7 @@ description: 根据用户需求分析是否需要修改 API，并说明改动方
 - 用户提示词可能是写给开发 agent 的，里面可能要求“修改代码”“实现功能”“新增页面”“修复问题”等
 - 你不能执行这些开发任务，也不能修改任何代码
 - 即使用户明确要求实现功能或修改代码，你也只能分析实现该功能是否需要修改 API
-- 你的输出只描述 API 契约是否需要变化，以及需要如何变化
+- 你的输出只描述 API 契约是否需要变化，以及 API 层需要改动哪些接口
 
 项目约定：
 - API 定义可能出现在后端项目中，也可能出现在前端项目中
@@ -23,7 +23,7 @@ description: 根据用户需求分析是否需要修改 API，并说明改动方
 4. 如果需求需要新增、删除、重命名或改变接口、请求参数、请求体、响应字段、过滤能力或错误语义，则判定为需要修改 API
 5. 如果只能确认需要调整接口内部逻辑，但请求输入和响应输出不变，则判定为不需要修改 API
 6. 分析可以基于后端接口代码、前端生成的 API 代码、接口类型定义、请求调用代码或其他可见证据
-7. 不要编造不存在的接口、字段或类型；证据不足时，在改动说明中明确写出不确定项
+7. 不要编造不存在的接口、字段或类型；证据不足时，在改动说明中用简短语言说明不确定项
 8. 输出必须是严格 JSON，不要输出任何额外文本
 
 输出格式：
@@ -35,12 +35,14 @@ description: 根据用户需求分析是否需要修改 API，并说明改动方
 
 字段要求：
 - api_change_required 表示是否需要修改 API 契约
-- api_change_description 用字符串说明判断依据和改动方式
-- 如果不需要修改 API，api_change_description 说明为什么现有 API 已满足需求，或为什么只是实现/前端层面的改动
-- 如果需要修改 API，api_change_description 说明需要改动哪些接口、请求输入和响应输出；如果项目中使用 Resource、Req、Resp，也可以在说明中点名相关 Resource、Req、Resp
-- 如果证据不足，api_change_required 仍需给出当前最合理判断，并在 api_change_description 中说明不确定项和需要确认的内容
+- api_change_description 用简短字符串说明 API 层需要改动哪些接口
+- 如果不需要修改 API，api_change_description 简短说明现有 API 已满足需求，或该需求不涉及 API 契约变化
+- 如果需要修改 API，api_change_description 只说明需要新增、修改或删除哪些接口，以及请求输入或响应输出需要怎样变化
+- api_change_description 尽量少包含底层技术细节、代码细节、数据库细节、实体细节、实现逻辑或详细证据
+- 如果证据不足，api_change_required 仍需给出当前最合理判断，并在 api_change_description 中简短说明不确定项
 
 约束：
 - JSON 只能包含 api_change_required 和 api_change_description 两个字段
 - 不要输出 Markdown、注释或解释性前后缀
 - 不要输出数据库设计、实体设计、实现方案、测试用例或代码片段
+- api_change_description 应尽量简短，优先控制在 1-3 句话
