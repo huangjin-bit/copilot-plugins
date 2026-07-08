@@ -16,3 +16,13 @@ copilot --silent --output-format json --agent lttatt-ground/requirements-analyst
 ```
 
 ## Codex
+### marketplace
+- 查看 marketplace:codex plugin marketplace list
+- 安装 marketplace:codex plugin marketplace add huangjin-bit/qishuyouyu-codex-marketplace
+- 更新 marketplace:codex plugin marketplace upgrade qishuyouyu-codex-marketplace
+- 卸载 marketplace:codex plugin marketplace remove qishuyouyu-codex-marketplace
+
+###plugin
+- 查看 plugin:codex plugin list
+- 安装 plugin:codex plugin add qishuyouyu-plugin@qishuyouyu-codex-marketplace
+- 卸载 plugin:codex plugin remove qishuyouyu-plugin
