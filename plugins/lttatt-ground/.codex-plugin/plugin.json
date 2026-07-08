@@ -1,0 +1,40 @@
+{
+  "name": "lttatt-ground",
+  "version": "1.0.0",
+  "description": "Codex support for LttAtt Ground, including the qsyy-kun skill for Kun MCP work item and task item creation.",
+  "author": {
+    "name": "易从",
+    "email": "781574155@qq.com"
+  },
+  "homepage": "https://github.com/781574155/copilot-plugins",
+  "repository": "https://github.com/781574155/copilot-plugins",
+  "license": "MIT",
+  "keywords": [
+    "lttatt-ground",
+    "qishuyouyu",
+    "kun",
+    "kun-mcp",
+    "qsyy-kun",
+    "work-item"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "LttAtt Ground",
+    "shortDescription": "Copilot agents plus Kun MCP skill support for Codex.",
+    "longDescription": "LttAtt Ground provides existing Copilot agents and a Codex qsyy-kun skill. The qsyy-kun skill routes Kun platform work item and task item creation requests to the Kun MCP capability without exposing backend APIs, authentication headers, application IDs, component IDs, or internal fields.",
+    "developerName": "易从",
+    "category": "Productivity",
+    "capabilities": [
+      "Interactive",
+      "Write"
+    ],
+    "websiteURL": "https://github.com/781574155/copilot-plugins",
+    "privacyPolicyURL": "https://github.com/781574155/copilot-plugins",
+    "termsOfServiceURL": "https://github.com/781574155/copilot-plugins",
+    "defaultPrompt": [
+      "通过 Kun MCP 给 drama-react 创建一个工作项。",
+      "给 drama-react 新建一个任务项：登录失败时错误提示不明确，需要优化。"
+    ],
+    "brandColor": "#0F766E"
+  }
+}
